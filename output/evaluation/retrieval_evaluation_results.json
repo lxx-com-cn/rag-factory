@@ -1,0 +1,29 @@
+{
+  "task": "retrieval",
+  "domain": "medical",
+  "metrics": [
+    "recall",
+    "precision",
+    "ndcg",
+    "mrr"
+  ],
+  "results": {
+    "precision@k": 0.27999999999999997,
+    "recall@k": 1.4,
+    "f1@k": 0.4666666666666668,
+    "ndcg@k": 0.6531976968374653,
+    "mrr": 0.25666666666666665,
+    "semantic_similarity": 0.7532913743234055
+  },
+  "config": {
+    "model": null,
+    "adapter": null,
+    "embedding_model": "/home/yaoxp/models/Qwen3-Embedding-06B/",
+    "rerank_model": "/home/yaoxp/models/Qwen3-Reranker-06B/",
+    "expansion_strategy": null,
+    "milvus_host": "172.16.0.93",
+    "milvus_port": 19530,
+    "milvus_collection": "rag_medical",
+    "quantization": "4bit"
+  }
+}

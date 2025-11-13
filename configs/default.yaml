@@ -1,0 +1,47 @@
+# RAG-Factory 默认配置 - 简化版
+
+# 模型配置
+model:
+  embedding_model: "/home/yaoxp/models/Qwen3-Embedding-06B/"
+  llm_model: "/home/yaoxp/models/Qwen3-14B/"
+  rerank_model: "/home/yaoxp/models/Qwen3-Reranker-06B/"
+  device: "cuda"
+  batch_size: 8
+  max_workers: 4
+
+# 分块配置
+chunking:
+  strategy: "dynamic"
+  target_chunk_size: 500
+  chunk_overlap: 50
+  min_chunk_size: 100
+  max_chunk_size: 1000
+  semantic_threshold: 0.7
+  enable_window_compression: true
+  adaptive_chunking: true
+
+# 检索配置
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+  enable_rerank: true
+  enable_query_expansion: true
+  expansion_strategy: "semantic"
+  enable_bm25: false
+
+# Milvus配置
+milvus:
+  host: "localhost"
+  port: 19530
+  collection_name: "rag_documents"
+
+# 优化配置
+optimization:
+  enable_cache: true
+  max_concurrent: 1
+  max_queue_size: 20
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "logs/rag_factory.log"

@@ -1,0 +1,41 @@
+# 医疗领域专用配置
+
+# 继承默认配置，只覆盖特定配置
+model:
+  embedding_model: "/home/yaoxp/models/Qwen3-Embedding-06B/"
+  rerank_model: "/home/yaoxp/models/Qwen3-Reranker-06B/"
+
+chunking:
+  strategy: "dynamic"
+  target_chunk_size: 400
+  chunk_overlap: 80
+  min_chunk_size: 150
+  max_chunk_size: 800
+  semantic_threshold: 0.75
+
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.75
+  enable_rerank: true
+  enable_query_expansion: true
+  expansion_strategy: "semantic"
+
+milvus:
+  collection_name: "medical_documents"
+
+# 医疗领域特定提示词
+prompt_templates:
+  system: |
+    你是一个专业的医疗助手，请基于以下医学知识提供准确、可靠的回答。
+    注意：
+    1. 医疗建议仅供参考，具体诊疗请咨询专业医生
+    2. 对于紧急医疗情况，请立即就医
+    3. 提供的药物信息仅供参考，请遵医嘱使用
+    
+  context: |
+    相关医学知识：
+    {context}
+    
+    用户问题：{query}
+    
+    请根据上述医学知识，以专业、准确、易懂的方式回答：

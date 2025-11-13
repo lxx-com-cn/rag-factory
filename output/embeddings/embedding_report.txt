@@ -1,0 +1,33 @@
+文档嵌入报告（语义增强版）
+============================================================
+领域: medical
+知识库目录: knowledge/medical
+集合名称: rag_medical11
+嵌入模型: /home/yaoxp/models/Qwen3-Embedding-06B/
+分块策略: dynamic
+向量数据库: Milvus
+Milvus地址: localhost:19530
+
+增强功能:
+  语义增强: 是
+  缓存启用: 是
+  BM25检索: 是
+  窗口压缩: 否
+  工作线程: 4
+  批处理大小: 16
+
+处理结果:
+  总文档数: 92896
+  成功处理: 92896
+  成功率: 100.00%
+
+RAG统计信息:
+  embedding_model: /home/yaoxp/models/Qwen3-Embedding-06B/
+  rerank_enabled: False
+  rerank_model: None
+  query_expansion_enabled: False
+  expansion_strategy: None
+  vector_db_type: milvus
+  document_count: 92787
+  chunk_strategy: dynamic
+  similarity_threshold: 0.75

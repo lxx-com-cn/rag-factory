@@ -1,0 +1,41 @@
+RAG系统评估报告 - generation
+==================================================
+任务: generation
+领域: medical
+数据集: evaluation/medical/medical_generation_benchmark.json
+指标: rouge, bleu, bertscore
+模型: /home/yaoxp/models/Qwen3-14B/
+适配器: /home/yaoxp/work/sft/unsloth-factory06/output/sft-qwen3-14b/final_adapter/
+量化: 4-bit
+Milvus: localhost:19530
+集合: 默认
+
+评估结果:
+metrics:
+  rouge-1: 0.1232
+  rouge-2: 0.0229
+  rouge-l: 0.1032
+  rouge-1-p: 0.0854
+  rouge-1-r: 0.2344
+  rouge-2-p: 0.0152
+  rouge-2-r: 0.0491
+  rouge-l-p: 0.0634
+  rouge-l-r: 0.2854
+  bleu: 0.0053
+  bleu-1: 0.0803
+  bleu-2: 0.0283
+  bleu-3: 0.0109
+  bleu-4: 0.0053
+  bertscore_precision: 0.8877
+  bertscore_recall: 0.8877
+  bertscore_f1: 0.8877
+  avg_pred_length: 667.0000
+  avg_ref_length: 171.0000
+  avg_pred_words: 421.0000
+  avg_ref_words: 84.3333
+  length_ratio: 3.9006
+counts:
+  total_samples: 3
+  empty_predictions: 0
+  empty_references: 0
+examples: [列表，长度=3]

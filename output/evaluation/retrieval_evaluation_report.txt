@@ -1,0 +1,19 @@
+RAG系统评估报告 - retrieval
+==================================================
+任务: retrieval
+领域: medical
+数据集: evaluation/medical/medical_retrieval_benchmark.json
+指标: recall, precision, ndcg, mrr
+模型: 未指定
+适配器: 未指定
+量化: 4-bit
+Milvus: 172.16.0.93:19530
+集合: rag_medical
+
+评估结果:
+precision@k: 0.2800
+recall@k: 1.4000
+f1@k: 0.4667
+ndcg@k: 0.6532
+mrr: 0.2567
+semantic_similarity: 0.7533

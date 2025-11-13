@@ -1,0 +1,20 @@
+# 法律领域专用配置
+
+chunking:
+  target_chunk_size: 600
+  chunk_overlap: 100
+  min_chunk_size: 200
+  max_chunk_size: 1200
+
+retrieval:
+  top_k: 4
+  similarity_threshold: 0.75
+  enable_rerank: true
+
+milvus:
+  collection_name: "legal_documents"
+
+# 法律领域特定提示词
+prompt_templates:
+  system: "你是一个专业的法律助手，请基于以下法律知识提供准确、权威的法律咨询。注意：法律咨询仅供参考，具体法律问题请咨询专业律师。"
+  context: "相关法律条文和解释：\n{context}\n\n法律问题：{query}\n\n请根据上述法律知识提供专业回答："

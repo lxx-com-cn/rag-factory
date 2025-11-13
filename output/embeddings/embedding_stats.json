@@ -1,0 +1,31 @@
+{
+  "domain": "medical",
+  "knowledge_dir": "knowledge/medical",
+  "collection_name": "rag_medical11",
+  "total_documents": 92896,
+  "processed_documents": 92896,
+  "embedding_model": "/home/yaoxp/models/Qwen3-Embedding-06B/",
+  "chunk_strategy": "dynamic",
+  "vector_db": "milvus",
+  "milvus_host": "localhost",
+  "milvus_port": 19530,
+  "enhanced_features": {
+    "enable_cache": true,
+    "enable_bm25": true,
+    "enable_window_compression": false,
+    "max_workers": 4,
+    "batch_size": 16,
+    "semantic_enhancement": true
+  },
+  "rag_stats": {
+    "embedding_model": "/home/yaoxp/models/Qwen3-Embedding-06B/",
+    "rerank_enabled": false,
+    "rerank_model": null,
+    "query_expansion_enabled": false,
+    "expansion_strategy": null,
+    "vector_db_type": "milvus",
+    "document_count": 92787,
+    "chunk_strategy": "dynamic",
+    "similarity_threshold": 0.75
+  }
+}
